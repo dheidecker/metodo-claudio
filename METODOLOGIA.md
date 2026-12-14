@@ -205,6 +205,13 @@ no Claude.
 **Lo único que un subagente no hace es trabajar con el chat cerrado**: muere con
 su sesión. Para eso están las tareas programadas.
 
+**El navegador que abres, lo cierras.** Si usaste Chrome (Claude in Chrome,
+`chrome-devtools`, el navegador integrado), al terminar cierra lo que abriste
+tú: pestañas, páginas e instancias. Las del usuario no se tocan. Un Chrome
+olvidado sigue ocupando RAM horas después de que el agente murió. Si delegas
+trabajo con navegador, escríbelo en el encargo: el subagente no hereda esta
+regla de tu contexto.
+
 ## 5. Lo irreversible lo decide un juez, no el usuario
 
 `git push`, despliegues, merges de PR, `gcloud run jobs execute`, `docker push`,
