@@ -150,6 +150,10 @@ En `<proyecto>/.claude/agents/<slug>.md`, con frontmatter `name`,
   «Para la memoria del rol:» y la anota quien lo llamó.
 - **Di de qué NO se ocupa.** Dos roles que se pisan el mismo archivo es la forma
   más rápida de perder trabajo. La frontera importa más que el nombre.
+- **El puesto no da competencia.** «Eres un desarrollador senior» ya no mejora
+  la precisión de los modelos actuales (medido en 2025-2026), y una persona que
+  no encaja con la tarea la empeora. Gasta las palabras del rol en el candado,
+  la frontera y las trampas; la línea de identidad, si va, que sea una.
 - **La `description` es el disparador**: es lo único que lee el orquestador para
   elegirlo. Qué hace, cuándo usarlo y cuándo no, en tres frases.
 - **Las trampas del proyecto van dentro del rol.** Un rol genérico que no sabe
